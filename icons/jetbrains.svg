@@ -1,0 +1,16 @@
+<svg width="256" height="256" title="JetBrains" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" id="jetbrains">
+<style>
+#jetbrains {
+    rect {fill: #15191C}
+
+    @media (prefers-color-scheme: light) {
+        rect {fill: #F4F2ED}
+    }
+}
+</style>
+<rect width="256" height="256" rx="40" fill="#15191C"/>
+<path d="M69.5 89L58.9213 99.5787C53.2175 105.2825 50 113.0337 50 121.1262V193.8125C50 200.54 55.46 206 62.1875 206H134.8738C142.9663 206 150.6931 202.7825 156.4212 197.0788L167 186.5Z" fill="#FC801D"/>
+<path d="M99.5787 58.9213L69.5 89L167 186.5L197.0788 156.4212C202.7825 150.7175 206 142.9663 206 134.8738V62.1875C206 55.46 200.54 50 193.8125 50H121.1262C113.0337 50 105.3069 53.2175 99.5787 58.9213Z" fill="#F001A0"/>
+<path d="M167 89H69.5V186.5H167Z" fill="#000000"/>
+<path d="M84.125 162.125H123.125V171.875H84.125Z" fill="#FFFFFF"/>
+</svg>
