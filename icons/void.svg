@@ -1,0 +1,35 @@
+<svg width="256" height="256" title="Void" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" id="void">
+  <!-- VoidZero artwork: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/brand-assets/void/void-icon-color.svg
+       Adapted for the Skills Icons tile. Upstream terms: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/LICENSE -->
+  <style>
+    @media (prefers-color-scheme: light) {
+      #void > .tile { fill: #F4F2ED; }
+    }
+  </style>
+  <rect class="tile" width="256" height="256" rx="40" fill="#15191C"/>
+  <svg x="56" y="56" width="144" height="144" viewBox="0 0 47 47">
+    <circle cx="23.5" cy="23.5" r="23.5" fill="#cb00e8"/>
+    <mask id="void-art-void-icon-m" x="0" y="0" width="47" height="47" maskUnits="userSpaceOnUse">
+      <circle cx="23.5" cy="23.5" r="23.5" fill="#fff"/>
+    </mask>
+    <g mask="url(#void-art-void-icon-m)">
+      <g filter="url(#void-art-void-icon-b)">
+        <ellipse cx="3.76" cy="21.62" rx="7.52" ry="28.2" fill="#8400c4" transform="rotate(35 3.76 21.62)"/>
+        <ellipse cx="12.22" cy="0.94" rx="4.7" ry="15.98" fill="#8400c4" transform="rotate(35 12.22 0.94)"/>
+        <ellipse cx="45.12" cy="31.96" rx="6.58" ry="22.56" fill="#ff6e5c" transform="rotate(35 45.12 31.96)"/>
+        <ellipse cx="31.02" cy="47.94" rx="4.7" ry="14.1" fill="#ff6e5c" transform="rotate(35 31.02 47.94)"/>
+      </g>
+      <g filter="url(#void-art-void-icon-h)" opacity=".55">
+        <ellipse cx="34.78" cy="9.4" rx="3.29" ry="12.22" fill="#ffe4dc" transform="rotate(35 34.78 9.4)"/>
+      </g>
+    </g>
+    <defs>
+      <filter id="void-art-void-icon-b" x="-28.2" y="-28.2" width="103.4" height="103.4" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+        <feGaussianBlur stdDeviation="3.76"/>
+      </filter>
+      <filter id="void-art-void-icon-h" x="-28.2" y="-28.2" width="103.4" height="103.4" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+        <feGaussianBlur stdDeviation="3.29"/>
+      </filter>
+    </defs>
+  </svg>
+</svg>
