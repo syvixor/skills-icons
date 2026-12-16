@@ -2,10 +2,12 @@
   <!-- VoidZero artwork: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/brand-assets/oxc/oxc-icon-color-light.svg
        Adapted for the Skills Icons tile. Upstream terms: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/LICENSE -->
   <style>
+  #oxc {
     @media (prefers-color-scheme: light) {
       rect { fill: #F4F2ED; }
-      #oxc .brand-brackets { fill: #212121; }
+      .brand-brackets { fill: #212121; }
     }
+  }
   </style>
   <rect width="256" height="256" rx="40" fill="#15191C"/>
   <svg x="41.375" y="75.125" width="173.25" height="105.75" viewBox="0 0 77 47">

@@ -2,11 +2,13 @@
   <!-- VoidZero artwork: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/brand-assets/void/void-icon-color.svg
        Adapted for the Skills Icons tile. Upstream terms: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/LICENSE -->
   <style>
+  #void {
     @media (prefers-color-scheme: light) {
-      #void > .tile { fill: #F4F2ED; }
+      rect { fill: #F4F2ED; }
     }
+  }
   </style>
-  <rect class="tile" width="256" height="256" rx="40" fill="#15191C"/>
+  <rect width="256" height="256" rx="40" fill="#15191C"/>
   <svg x="56" y="56" width="144" height="144" viewBox="0 0 47 47">
     <circle cx="23.5" cy="23.5" r="23.5" fill="#cb00e8"/>
     <mask id="void-art-void-icon-m" x="0" y="0" width="47" height="47" maskUnits="userSpaceOnUse">

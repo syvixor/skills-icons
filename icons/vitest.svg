@@ -2,12 +2,14 @@
   <!-- VoidZero artwork: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/brand-assets/vitest/vitest-icon-color-light.svg
        Adapted for the Skills Icons tile. Upstream terms: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/LICENSE -->
   <style>
+  #vitest {
     @media (prefers-color-scheme: light) {
-      #vitest > .tile { fill: #F4F2ED; }
-      #vitest .brand-brackets { fill: #08060E; }
+      rect { fill: #F4F2ED; }
+      .brand-brackets { fill: #212121; }
     }
+  }
   </style>
-  <rect class="tile" width="256" height="256" rx="40" fill="#15191C"/>
+  <rect width="256" height="256" rx="40" fill="#15191C"/>
   <svg x="41.375" y="75.125" width="173.25" height="105.75" viewBox="0 0 77 47">
     <path fill="#00ff74" d="M36.765 42.974a1.13 1.13 0 0 1-1.653.36L15.964 29.406a1.13 1.13 0 0 1-.466-.916V11.706c0-.924 1.05-1.458 1.797-.916l11.712 8.518a2.263 2.263 0 0 0 3.303-.72l9.7-17.244c.2-.355.577-.577.986-.577h15.575c.866 0 1.411.933.987 1.687L36.765 42.97z"/>
     <mask id="vitest-art-a" width="45" height="44" x="15" y="0" maskUnits="userSpaceOnUse">
