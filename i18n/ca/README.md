@@ -23,6 +23,7 @@ Mostra el teu stack tecnològic amb icones netes i personalitzables, només llis
 - 🇯🇵 [日本語 (Japanese)](../ja/README.md)
 - 🇮🇳 [हिन्दी (Hindi)](../hin/README.md)
 - 🇮🇳 [മലയാളം (Malayalam)](../ml/README.md)
+- 🇮🇳 [ಕನ್ನಡ (Kannada)](../kn/README.md)
 - 🇬🇷 [Ελληνικά (Greek)](../el/README.md)
 - 🇧🇷 [Português Brasileiro (Brazilian Portuguese)](../pt-BR/README.md)
 - 🇲🇾 [Bahasa Melayu (Malay)](../ms/README.md)

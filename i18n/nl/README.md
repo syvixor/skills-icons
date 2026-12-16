@@ -23,6 +23,7 @@ Laat je tech stack zien met schone, aanpasbare iconen. Geef gewoon de technologi
 - 🇯🇵 [日本語 (Japans)](../ja/README.md)
 - 🇮🇳 [हिन्दी (Hindi)](../hin/README.md)
 - 🇮🇳 [മലയാളം (Malayalam)](../ml/README.md)
+- 🇮🇳 [ಕನ್ನಡ (Kannada)](../kn/README.md)
 - 🇬🇷 [Ελληνικά (Grieks)](../el/README.md)
 - 🇧🇷 [Português Brasileiro (Braziliaans Portugees)](../pt-BR/README.md)
 - 🇲🇾 [Bahasa Melayu (Maleis)](../ms/README.md)

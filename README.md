@@ -23,6 +23,7 @@ Showcase your tech stack with clean, customizable icons, just list the technolog
 - 🇯🇵 [日本語 (Japanese)](./i18n/ja/README.md)
 - 🇮🇳 [हिन्दी (Hindi)](./i18n/hin/README.md)
 - 🇮🇳 [മലയാളം (Malayalam)](./i18n/ml/README.md)
+- 🇮🇳 [ಕನ್ನಡ (Kannada)](./i18n/kn/README.md)
 - 🇬🇷 [Ελληνικά (Greek)](./i18n/el/README.md)
 - 🇧🇷 [Português Brasileiro (Brazilian Portuguese)](./i18n/pt-BR/README.md)
 - 🇲🇾 [Bahasa Melayu (Malay)](./i18n/ms/README.md)
