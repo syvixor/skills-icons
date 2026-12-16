@@ -3,11 +3,11 @@
        Adapted for the Skills Icons tile. Upstream terms: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/LICENSE -->
   <style>
     @media (prefers-color-scheme: light) {
-      #viteplus > .tile { fill: #F4F2ED; }
-      #viteplus .brand-brackets { fill: #08060E; }
+      react { fill: #F4F2ED; }
+      #viteplus .brand-brackets { fill: #212121; }
     }
   </style>
-  <rect class="tile" width="256" height="256" rx="40" fill="#15191C"/>
+  <rect width="256" height="256" rx="40" fill="#15191C"/>
   <svg x="35.75" y="75.125" width="184.5" height="105.75" viewBox="0 0 82 47">
     <path fill="#6553ff" d="M40.155 45.705c-.663.845-2.02.375-2.02-.698V34.705a2.26 2.26 0 0 0-2.261-2.261H24.499c-.92 0-1.456-1.04-.92-1.788l7.478-10.47c1.07-1.497 0-3.578-1.841-3.578H15.45c-.92 0-1.456-1.04-.92-1.788l9.695-13.574c.213-.297.556-.474.92-.474h28.89c.92 0 1.456 1.04.92 1.788l-7.478 10.47c-1.07 1.497 0 3.578 1.841 3.578h11.375c.943 0 1.473 1.088.89 1.83l-21.425 27.27z"/>
     <mask id="viteplus-art-a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse">

@@ -3,11 +3,11 @@
        Adapted for the Skills Icons tile. Upstream terms: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/LICENSE -->
   <style>
     @media (prefers-color-scheme: light) {
-      #rolldown > .tile { fill: #F4F2ED; }
-      #rolldown .brand-brackets { fill: #08060E; }
+      rect { fill: #F4F2ED; }
+      #rolldown .brand-brackets { fill: #212121; }
     }
   </style>
-  <rect class="tile" width="256" height="256" rx="40" fill="#15191C"/>
+  <rect width="256" height="256" rx="40" fill="#15191C"/>
   <svg x="41.375" y="75.125" width="173.25" height="105.75" viewBox="0 0 77 47">
     <path fill="#ff4100" d="M56.075.771c.958 0 1.482 1.118.868 1.855L46.5 15.159c-1.228 1.473-.181 3.711 1.738 3.711h10.1c.96 0 1.483 1.118.869 1.855L38.999 44.977a1.132 1.132 0 0 1-1.739 0L17.052 20.725c-.614-.737-.09-1.855.868-1.855h10.1c1.917 0 2.966-2.238 1.738-3.711L19.314 2.626c-.614-.737-.09-1.855.868-1.855z"/>
     <mask id="rolldown-art-a" width="44" height="46" x="16" y="0" maskUnits="userSpaceOnUse">
