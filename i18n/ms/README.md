@@ -23,6 +23,7 @@ Tunjukkan tumpukan teknologi anda dengan ikon yang bersih dan boleh disesuaikan,
 - 🇯🇵 [日本語 (Japanese)](./i18n/ja/README.md)
 - 🇮🇳 [हिन्दी (Hindi)](./i18n/hin/README.md)
 - 🇮🇳 [മലയാളം (Malayalam)](./i18n/ml/README.md)
+- 🇮🇳 [ಕನ್ನಡ (Kannada)](../kn/README.md)
 - 🇬🇷 [Ελληνικά (Greek)](./i18n/el/README.md)
 - 🇧🇷 [Português Brasileiro (Brazilian Portuguese)](./i18n/pt-BR/README.md)
 - 🇲🇾 Bahasa Melayu (Malay) ⬅

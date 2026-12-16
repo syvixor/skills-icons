@@ -21,13 +21,13 @@
 - 🇩🇪 [Deutsch (German)](../de/README.md)
 - 🇰🇷 [한국어 (Korean)](../ko/README.md)
 - 🇯🇵 [日本語 (Japanese)](../ja/README.md)
--   🇮🇳 [हिन्दी (Hindi)](../hin/README.md)
--    🇮🇳 [മലയാളം (Malayalam)](../ml/README.md)
--   🇮🇳 ಕನ್ನಡ (Kannada) ⬅
+- 🇮🇳 [हिन्दी (Hindi)](../hin/README.md)
+- 🇮🇳 [മലയാളം (Malayalam)](../ml/README.md)
+- 🇮🇳 ಕನ್ನಡ (Kannada) ⬅
 - 🇬🇷 [Ελληνικά (Greek)](../el/README.md)
 - 🇧🇷 [Português Brasileiro (Brazilian Portuguese)](../pt-BR/README.md)
 - 🇲🇾 [Bahasa Melayu (Malay)](../ms/README.md)
--   🇧🇩 [বাংলা (Bengali)](../bn/README.md)
+- 🇧🇩 [বাংলা (Bengali)](../bn/README.md)
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
