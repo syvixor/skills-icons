@@ -3,7 +3,7 @@
        Adapted for the Skills Icons tile. Upstream terms: https://github.com/voidzero-dev/community-design-resources/blob/6395a5db8e726625f36483d1cd64f6dcd210d3c5/LICENSE -->
   <style>
     @media (prefers-color-scheme: light) {
-      react { fill: #F4F2ED; }
+      rect { fill: #F4F2ED; }
       #viteplus .brand-brackets { fill: #212121; }
     }
   </style>
