@@ -1,0 +1,13 @@
+<svg width="256" height="256" title="Git Large File Storage" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" id="gitlfs">
+<style>
+#gitlfs {
+    rect {fill: #15191C}
+
+    @media (prefers-color-scheme: light) {
+        rect {fill: #F4F2ED}
+    }
+}
+</style>
+<rect width="256" height="256" rx="40" fill="#15191C"/>
+<path d="M127.78 50L48 96.0871V160.64L126.6 206V141.467L206.333 95.3869L177.113 78.5152L97.3867 124.562V150.483L78.8867 139.807V113.899L158.653 67.8187L127.78 50ZM208 98.2878L129.933 143.401V206L208 160.867V98.3011V98.2878Z" fill="#F64935"/>
+</svg>
