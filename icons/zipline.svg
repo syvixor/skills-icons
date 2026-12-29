@@ -1,0 +1,15 @@
+<svg width="256" height="256" title="Zipline" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" id="zipline">
+<style>
+#zipline {
+    rect {fill: #15191C}
+    path {fill: #F3F2EE}
+
+    @media (prefers-color-scheme: light) {
+        rect {fill: #F4F2ED}
+        path {fill: #0A0A0C}
+    }
+}
+</style>
+<rect width="256" height="256" rx="40" fill="#15191C"/>
+<path d="M50 102H76V76H50ZM128 128V102H102V128ZM180 141V154H206V128H180V115H154V128H128V154H154V141ZM102 180V154H76V180Z" fill="#F3F2EE"/>
+</svg>
