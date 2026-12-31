@@ -1,6 +1,4 @@
-import type { Response } from "express";
-
-export const generateSVG = (icons: string[], perLine: number = 15) => {
+export const generateSVG = (icons: string[], perLine: number = 15): string => {
     const length = Math.min(perLine * 300, icons.length * 300) - 44;
     const height = Math.ceil(icons.length / perLine) * 300 - 44;
     const scaledHeight = height * (48 / (300 - 44));
@@ -28,12 +26,12 @@ export const generateSVG = (icons: string[], perLine: number = 15) => {
                 modified = modified.replace(gradient, "");
             }
         });
-        
+
         return {
             defs: defs.join("\n"),
             content: modified
-        }
-    }
+        };
+    };
 
     const processedIcons = icons.map((icon, index) => processSVG(icon, index));
 
@@ -46,14 +44,5 @@ export const generateSVG = (icons: string[], perLine: number = 15) => {
             <g transform="translate(${(index % perLine) * 300}, ${Math.floor(index / perLine) * 300})">
                 ${icon.content}
             </g>`).join("\n")}
-    </svg>`
-}
-
-export const sendError = (res: Response, statusCode: number, statusMessage: string, detail: string) => {
-    res.status(statusCode).statusMessage = statusMessage;
-    res.json({
-        statusCode,
-        statusMessage,
-        detail
-    });
-}
+    </svg>`;
+};
