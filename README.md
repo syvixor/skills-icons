@@ -81,10 +81,10 @@ We welcome contributions from anyone! If you'd like to help, please follow the d
 git clone https://github.com/syvixor/skills-icons.git
 
 # Install dependencies
-pnpm install # or npm install
+yarn install
 
 # Run development server
-pnpm dev # or npm run dev
+yarn dev
 ```
 
 For more instructions on how to get started, check out the guidelines in the [CONTRIBUTING.md](.github/CONTRIBUTING.md).
