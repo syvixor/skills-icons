@@ -85,6 +85,9 @@ yarn install
 
 # Run development server
 yarn dev
+
+# Run tests
+yarn test
 ```
 
 For more instructions on how to get started, check out the guidelines in the [CONTRIBUTING.md](.github/CONTRIBUTING.md).
