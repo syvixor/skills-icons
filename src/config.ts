@@ -6,6 +6,7 @@ export const config = {
     iconBaseUrl: "https://raw.githubusercontent.com/syvixor/skills-icons/refs/heads/main/icons",
     redirectUrl: "https://builder.syvixor.com",
     cacheControl: "public, s-maxage=86400, stale-while-revalidate=3600",
+    allIconsCacheControl: "public, s-maxage=21600, stale-while-revalidate=3600",
     radius: {
         default: 40,
         min: 25,

@@ -110,6 +110,7 @@ router.get("/icons/all", async (_req: Request, res: Response) => {
             });
         }
 
+        res.setHeader("Cache-Control", config.allIconsCacheControl);
         sendSuccess(res, 200, icons, { count: icons.length });
     } catch (error) {
         logger.withTag("icons").error("Failed to list icons", error);
