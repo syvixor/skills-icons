@@ -36,7 +36,7 @@ Depois de submeter um pull request, os mantenedores irão revê-lo e podem solic
 
 ## Código de Conduta
 
-Ao contribuir para este projeto, concorda em cumprir o nosso [Código de Conduta](../../.github/CODE_OF_CONDUCT.md), que estabelece expectativas para uma comunicação respeitosa e inclusiva.
+Ao contribuir para este projeto, concorda em cumprir o nosso [Código de Conduta](./CODE_OF_CONDUCT.md), que estabelece expectativas para uma comunicação respeitosa e inclusiva.
 
 ## Licenciamento
 

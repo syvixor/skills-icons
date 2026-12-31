@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 使用干净、可定制的图标展示您的技术堆栈，只需列出您使用的技术，用逗号分隔。
+</p>
 
-### 例子 💡
-
-![Banner Dark](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> 如果您能为我们的仓库点个星星，我们将不胜感激！这有助于提升项目可见度并获得支持。
 
 ### 可用语言 🌐
 
@@ -31,19 +45,20 @@
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> 如果您能为我们的仓库点个星星，我们将不胜感激！这有助于提升项目可见度并获得支持。
-
 #### 主链接 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### 例子 ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### 预览 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### 配置选项 🛠️
 
@@ -52,6 +67,12 @@
 | `i`       | 逗号分隔的图标名称列表         | 是    | /      |
 | `perline` | 每行显示的图标数量            | 否    | 15     |
 | `radius`  | 图标圆角半径 (取值范围 25-85)  | 否    | 40     |
+
+### 深色与浅色模式 🌗
+
+`Skills Icons` 现已支持自动主题检测 — 图标将自动适应您系统的深色 🌙 或浅色 ☀️ 模式，无需任何参数或手动设置。
+
+此功能由 `CSS` 内置媒体查询 `prefers-color-scheme` 实现，它会检测用户当前的主题偏好并相应调整 SVG 颜色。
 
 ### 可用图标 🎨
 
@@ -74,10 +95,13 @@
 git clone https://github.com/syvixor/skills-icons.git
 
 # 安装依赖
-pnpm install  # 或 npm install
+yarn install
 
 # 启动开发服务器
-pnpm dev  # 或 npm run dev
+yarn dev
+
+# 运行测试
+yarn test
 ```
 
 更多指引请查看 [贡献指南](./CONTRIBUTING.md)。
@@ -125,10 +149,6 @@ sudo docker run -p 3000:3000 skills-icons
 ### 感谢所有贡献者 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### 技术支持 🛟
-
-本项目由 [Vercel](https://vercel.com) 部署托管
 
 ### 许可证 📝
 

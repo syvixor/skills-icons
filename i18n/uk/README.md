@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 Демонструйте свій tech-stack за допомогою настроюваних іконок: просто перелічіть через кому технології, які хочете використати.
+</p>
 
-### Приклад 💡
-
-![Banner Dark](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> Ми будемо дуже вдячні, якщо ви поставите нашому репозиторію зірку! Це допоможе нам стати помітнішими та підтримає проєкт.
 
 ### Доступні мови 🌐
 
@@ -31,19 +45,20 @@
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> Ми будемо дуже вдячні, якщо ви поставите нашому репозиторію зірку! Це допоможе нам стати помітнішими та підтримає проєкт.
-
 #### Основні URL 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Приклад ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Попередній перегляд 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Параметри конфігурації 🛠️
 
@@ -52,6 +67,12 @@
 | `i`       | Список назв іконок, розділених комами                 | Так          | /                |
 | `perline` | Кількість іконок у рядку                              | Ні           | 15               |
 | `radius`  | Радіус заокруглення кутів іконок (значення від 25 до 85) | Ні        | 40               |
+
+### Темна та світла тема 🌗
+
+`Skills Icons` тепер підтримує автоматичне визначення теми — іконки плавно адаптуються до темного 🌙 або світлого ☀️ режиму вашої системи без параметрів чи ручного налаштування.
+
+Це працює завдяки вбудованому медіазапиту `CSS` `prefers-color-scheme`, який визначає поточні уподобання користувача щодо теми та відповідно змінює кольори SVG.
 
 ### Доступні іконки 🎨
 
@@ -74,10 +95,13 @@
 git clone https://github.com/syvixor/skills-icons.git
 
 # Встановити залежності
-pnpm install # або npm install
+yarn install
 
 # Запустити сервер розробки
-pnpm dev # або npm run dev
+yarn dev
+
+# Запустити тести
+yarn test
 ```
 
 Додаткові інструкції для початку роботи дивіться в рекомендаціях у [CONTRIBUTING.md](./CONTRIBUTING.md).
@@ -129,10 +153,6 @@ sudo docker run -p 3000:3000 skills-icons
 ### Подяка всім учасникам 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Powered By 🛟
-
-Цей проєкт надається та хоститься за допомогою [Vercel](https://vercel.com)
 
 ### Ліцензія 📝
 

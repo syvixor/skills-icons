@@ -1,11 +1,26 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 技術スタックをきれいでカスタマイズ可能なアイコンで紹介しましょう。使っている技術をカンマ区切りで並べるだけです。
+</p>
 
-### 例 💡
-
-![Banner Dark](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> リポジトリにスターを付けていただけると大変助かります！
+> プロジェクトの可視性向上と支援につながります。
 
 ### 利用可能な言語 🌐
 
@@ -31,20 +46,20 @@
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> リポジトリにスターを付けていただけると大変助かります！
-> プロジェクトの可視性向上と支援につながります。
-
 #### メイン URL 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### 例 ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### プレビュー 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### 設定オプション 🛠️
 
@@ -81,10 +96,13 @@
 git clone https://github.com/syvixor/skills-icons.git
 
 # 依存関係をインストール
-pnpm install # または npm install
+yarn install
 
 # 開発サーバーを起動
-pnpm dev # または npm run dev
+yarn dev
+
+# テストを実行
+yarn test
 ```
 
 詳しい開始方法については、[CONTRIBUTING.md](./CONTRIBUTING.md) のガイドラインをご確認ください。
@@ -141,10 +159,6 @@ sudo docker run -p 3000:3000 skills-icons
 ### すべてのコントリビューターに感謝 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Powered By 🛟
-
-このプロジェクトは [Vercel](https://vercel.com) を使用してデプロイ・ホスティングされています。
 
 ### ライセンス 📝
 

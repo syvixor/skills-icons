@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 Laat je tech stack zien met schone, aanpasbare iconen. Geef gewoon de technologieën op die je gebruikt, gescheiden door komma's.
+</p>
 
-### Voorbeeld 💡
-
-![Banner Donker](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Licht](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> We zouden het erg waarderen als je overweegt onze repository een ster te geven! Het helpt ons zichtbaarheid te krijgen en het project te ondersteunen.
 
 ### Beschikbare talen 🌐
 
@@ -31,19 +45,20 @@ Laat je tech stack zien met schone, aanpasbare iconen. Geef gewoon de technologi
 - 🇮🇩 [Bahasa Indonesia (Indonesisch)](../id/README.md)
 - 🇳🇱 Nederlands (Dutch) ⬅
 
-> [!IMPORTANT]
-> We zouden het erg waarderen als je overweegt onze repository een ster te geven! Het helpt ons zichtbaarheid te krijgen en het project te ondersteunen.
-
 #### Hoofd-URL's 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Voorbeeld ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Voorvertoning 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Configuratieopties 🛠️
 
@@ -80,10 +95,13 @@ We verwelkomen bijdragen van iedereen! Als je wilt helpen, volg dan de gedetaill
 git clone https://github.com/syvixor/skills-icons.git
 
 # Installeer afhankelijkheden
-pnpm install # of npm install
+yarn install
 
 # Start ontwikkelserver
-pnpm dev # of npm run dev
+yarn dev
+
+# Tests uitvoeren
+yarn test
 ```
 
 Voor meer instructies over hoe je aan de slag kunt, bekijk de richtlijnen in [CONTRIBUTING.md](./CONTRIBUTING.md).
@@ -140,10 +158,6 @@ Als je dit project nuttig vindt, overweeg dan:
 ### Dank aan alle bijdragers 🙏
 
 [![Bijdragers](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Mogelijk gemaakt door 🛟
-
-Dit project wordt gedeployed en gehost via [Vercel](https://vercel.com)
 
 ### Licentie 📝
 

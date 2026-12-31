@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
-Showcase your tech stack with clean, customizable icons, just list the technologies you use, separated by commas.
+<p align="center">
+  Showcase your tech stack with clean, customizable icons, just list the technologies you use, separated by commas.
+</p>
 
-### Example 💡
-
-![Banner Dark](./.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](./.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> We'd really appreciate it if you would consider starring our repository! It helps us gain visibility and support the project.
 
 ### Available Languages 🌐
 
@@ -31,20 +45,20 @@ Showcase your tech stack with clean, customizable icons, just list the technolog
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](./i18n/id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](./i18n/nl/README.md)
 
-
-> [!IMPORTANT]
-> We'd really appreciate it if you would consider starring our repository! It helps us gain visibility and support the project.
-
 #### Main URLs 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Example ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Preview 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Configuration Options 🛠️
 
@@ -144,10 +158,6 @@ If you find this project helpful, consider:
 ### Thanks To All The contributors 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Powered By 🛟
-
-This project is deployed and hosted using [Vercel](https://vercel.com)
 
 ### License 📝
 

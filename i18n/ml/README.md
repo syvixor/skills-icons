@@ -1,12 +1,27 @@
-## സ്കിൽസ് ഐക്കൻസ് ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 ക്ലീൻ, കസ്റ്റമൈസ്ചെയ്യാവുന്ന ഐക്കണുകൾ ഉപയോഗിച്ച് നിങ്ങളുടെ ടെക് സ്റ്റാക്ക് പ്രദർശിപ്പിക്കുക.
 നിങ്ങൾ ഉപയോഗിക്കുന്ന ടെക്‌നോളജികൾ കമ്മ (`,`) ഉപയോഗിച്ച് വേർതിരിച്ച് ലിസ്റ്റ് ചെയ്യുക.
+</p>
 
-### ഉദാഹരണം 💡
-
-![Banner Dark](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> ഞങ്ങളുടെ റെപ്പോസിറ്ററിയെ ⭐ സ്റ്റാർ ചെയ്യാൻ നിങ്ങൾ പരിഗണിക്കുമെങ്കിൽ ഞങ്ങൾ വളരെ നന്ദിയുള്ളവരായിരിക്കും!
+> ഇത് പ്രോജക്റ്റിന് കൂടുതൽ ദൃശ്യത ലഭിക്കാനും പിന്തുണ വർധിക്കാനും സഹായിക്കും.
 
 ### ലഭ്യമായ ഭാഷകൾ 🌐
 
@@ -32,20 +47,20 @@
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> ഞങ്ങളുടെ റെപ്പോസിറ്ററിയെ ⭐ സ്റ്റാർ ചെയ്യാൻ നിങ്ങൾ പരിഗണിക്കുമെങ്കിൽ ഞങ്ങൾ വളരെ നന്ദിയുള്ളവരായിരിക്കും!
-> ഇത് പ്രോജക്റ്റിന് കൂടുതൽ ദൃശ്യത ലഭിക്കാനും പിന്തുണ വർധിക്കാനും സഹായിക്കും.
-
 #### പ്രധാനമായ URLs 🔗
 
-* [https://skills.syvixor.com](https://skills.syvixor.com)
-* [https://skills-icons.vercel.app](https://skills-icons.vercel.app)
+- https://skills.syvixor.com
+- https://skills-icons.vercel.app
+
+##### ഉദാഹരണം ❔
 
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### പ്രിവ്യൂ 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### കോൺഫിഗറേഷനുകൾ  ഓപ്ഷനുകൾ 🛠️
 
@@ -92,14 +107,13 @@
 git clone https://github.com/syvixor/skills-icons.git
 
 # ഡിപ്പൻഡൻസികൾ ഇൻസ്റ്റാൾ ചെയ്യുക
-pnpm install
-# അല്ലെങ്കിൽ
-npm install
+yarn install
 
 # ഡെവലപ്പ്മെന്റ് സർവർ പ്രവർത്തിപ്പിക്കുക
-pnpm dev
-# അല്ലെങ്കിൽ
-npm run dev
+yarn dev
+
+# ടെസ്റ്റുകൾ പ്രവർത്തിപ്പിക്കുക
+yarn test
 ```
 
 ആരംഭിക്കാൻ കൂടുതൽ നിർദ്ദേശങ്ങൾക്കായി
@@ -170,11 +184,6 @@ sudo docker run -p 3000:3000 skills-icons
 ### സംഭാവന ചെയ്ത എല്ലാവർക്കും നന്ദി 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### പവർഡ് ബൈ 🛟
-
-ഈ പ്രോജക്റ്റ്
-[Vercel](https://vercel.com) ഉപയോഗിച്ചാണ് ഡിപ്ലോയ്മെന്റ് ചെയ്യുകയും ഹോസ്റ്റ് ചെയ്യുകയും ചെയ്തിരിക്കുന്നത്.
 
 ### ലൈസൻസ് 📝
 

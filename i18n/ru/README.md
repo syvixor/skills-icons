@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 Продемонстрируйте свой стэк технологий с четкими, кастомизированными иконками. Просто перечислите его, разделяя запятыми.
+</p>
 
-### Пример 💡
-
-![Banner Dark](./example-dark-ru.png#gh-dark-mode-only)
-![Banner Light](./example-light-ru.png#gh-light-mode-only)
+> [!IMPORTANT]
+> Мы будем очень признательны, если вы поставите ⭐ нашему репозиторию! Это большая поддержка для проекта.
 
 ### Доступные языки 🌐
 
@@ -31,19 +45,20 @@
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> Мы будем очень признательны, если вы поставите ⭐ нашему репозиторию! Это большая поддержка для проекта.
-
 #### Главные ссылки 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Пример ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Предпросмотр 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Параметры конфигурации 🛠️
 
@@ -52,6 +67,12 @@
 | `i`       | Названия иконок, разделенные запятой         | Да         | /            |
 | `perline` | Количество иконок на каждой линии            | Нет        | 15           |
 | `radius`  | Радиус углов иконки (значение между 25 и 85) | Нет        | 40           |
+
+### Тёмная и светлая тема 🌗
+
+`Skills Icons` теперь поддерживает автоматическое определение темы — иконки плавно адаптируются к тёмному 🌙 или светлому ☀️ режиму вашей системы без параметров и ручной настройки.
+
+Это работает благодаря встроенному медиазапросу `CSS` `prefers-color-scheme`, который определяет текущие предпочтения пользователя по теме и соответствующим образом изменяет цвета SVG.
 
 ### Доступные иконки 🎨
 
@@ -74,10 +95,13 @@
 git clone https://github.com/syvixor/skills-icons.git
 
 # Установка зависимостей
-pnpm install # или npm install
+yarn install
 
 # Запуск девелоперского сервера
-pnpm dev # или npm run dev
+yarn dev
+
+# Запуск тестов
+yarn test
 ```
 
 Больше гайдов вы найдете в нашем [файле по вкладу в проект](./CONTRIBUTING.md)
@@ -130,10 +154,6 @@ sudo docker run -p 3000:3000 skills-icons
 ### Спасибо всем, кто сделал вклад в проект 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Сделано с помощью 🛟
-
-Этот проект развертен и хостится, используя [Vercel](https://vercel.com)
 
 ### Лицензия 📝
 

@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 Mostra il tuo stack tecnico con icone pulite e personalizzabili: ti basta elencare le tecnologie che usi, separate da virgole.
+</p>
 
-### Esempio 💡
-
-![Banner Dark](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> Ci farebbe molto piacere se volessi mettere una stella al nostro repository! Ci aiuta a ottenere visibilità e a sostenere il progetto.
 
 ### Lingue disponibili 🌐
 
@@ -31,19 +45,20 @@ Mostra il tuo stack tecnico con icone pulite e personalizzabili: ti basta elenca
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> Ci farebbe molto piacere se volessi mettere una stella al nostro repository! Ci aiuta a ottenere visibilità e a sostenere il progetto.
-
 #### URL principali 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Esempio ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Anteprima 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Opzioni di configurazione 🛠️
 
@@ -52,6 +67,12 @@ Mostra il tuo stack tecnico con icone pulite e personalizzabili: ti basta elenca
 | `i`       | Elenco di nomi di icone separati da virgole   | Sì           | /           |
 | `perline` | Numero di icone per riga                      | No           | 15          |
 | `radius`  | Raggio degli angoli delle icone (tra 25 e 85) | No           | 40          |
+
+### Modalità Chiaro e Scuro 🌗
+
+`Skills Icons` ora supporta il rilevamento automatico del tema: le icone si adattano senza soluzione di continuità alla modalità scura 🌙 o chiara ☀️ del tuo sistema, senza parametri né configurazione manuale.
+
+Questo comportamento è reso possibile dalla media query integrata di `CSS` `prefers-color-scheme`, che rileva la preferenza del tema corrente dell'utente e regola di conseguenza i colori SVG.
 
 ### Icone disponibili 🎨
 
@@ -74,10 +95,13 @@ Accogliamo contributi da chiunque! Se vuoi dare una mano, segui le linee guida d
 git clone https://github.com/syvixor/skills-icons.git
 
 # Installa le dipendenze
-pnpm install # or npm install
+yarn install
 
 # Run il server di sviluppo
-pnpm dev # or npm run dev
+yarn dev
+
+# Esegui i test
+yarn test
 ```
 
 Per altre istruzioni su come iniziare, consulta le linee guida in [CONTRIBUTING.md](./CONTRIBUTING.md).
@@ -134,10 +158,6 @@ Se trovi utile questo progetto, valuta di:
 ### Grazie a tutti i contributor 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Offerto da 🛟
-
-Questo progetto è distribuito e ospitato con [Vercel](https://vercel.com)
 
 ### Licenza 📝
 

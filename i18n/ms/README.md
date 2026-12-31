@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 Tunjukkan tumpukan teknologi anda dengan ikon yang bersih dan boleh disesuaikan, hanya senaraikan teknologi yang anda gunakan, dipisahkan dengan koma.
+</p>
 
-### Contoh 💡
-
-![Banner Dark](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> Kami sangat menghargai jika anda mempertimbangkan untuk memberi bintang pada repositori kami! Ini membantu kami mendapatkan keterlihatan repositori dan menyokong projek ini.
 
 ### Bahasa yang Tersedia 🌐
 
@@ -31,19 +45,20 @@ Tunjukkan tumpukan teknologi anda dengan ikon yang bersih dan boleh disesuaikan,
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> Kami sangat menghargai jika anda mempertimbangkan untuk memberi bintang pada repositori kami! Ini membantu kami mendapatkan keterlihatan repositori dan menyokong projek ini.
-
 #### Pautan Utama 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Contoh ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Pratonton 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Pilihan Konfigurasi 🛠️
 
@@ -80,10 +95,13 @@ Kami mengalu-alukan sumbangan daripada sesiapa sahaja! Jika anda ingin membantu,
 git clone https://github.com/syvixor/skills-icons.git
 
 # Pasang dependensi
-pnpm install # or npm install
+yarn install
 
 # Jalankan pelayan pembangunan
-pnpm dev # or npm run dev
+yarn dev
+
+# Jalankan ujian
+yarn test
 ```
 
 Untuk arahan lanjut mengenai cara bermula, sila lihat garis panduan dalam [CONTRIBUTING.md](./CONTRIBUTING.MD).
@@ -140,10 +158,6 @@ Jika anda mendapati projek ini bermanfaat, pertimbangkan untuk:
 ### Terima kasih kepada semua penyumbang. 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Dikuasakan oleh 🛟
-
-Projek ini digunakan dan dihoskan menggunakan [Vercel](https://vercel.com)
 
 ### License 📝
 

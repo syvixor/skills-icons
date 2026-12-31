@@ -1,11 +1,25 @@
-## Beceri İkonları ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 Kullandığınız teknolojik şeyleri temiz ve özelleştirilebilir ikonlarla temsil edin. Yapmak için kullandığınız şeyleri virgüllerle ayrılmış halde listelemek yeter.
+</p>
 
-### Örnek 💡
-
-![Koyu](../../.github/example-dark.png#gh-dark-mode-only)
-![Açık](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> Eğer projemizi yıldızlarsanız çok memnun oluruz! Bu görününürlük kazanmamızı sağlıyor ve projeyi destekliyor.
 
 ### Kullanılabilir Diller 🌐
 
@@ -31,19 +45,20 @@ Kullandığınız teknolojik şeyleri temiz ve özelleştirilebilir ikonlarla te
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> Eğer projemizi yıldızlarsanız çok memnun oluruz! Bu görününürlük kazanmamızı sağlıyor ve projeyi destekliyor.
-
 #### Ana Adresler 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Örnek ❔
+
 ```markdown
-[![Beceriler](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Beceriler](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Beceriler](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Önizleme 🌄
+
+[![Beceriler](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Konfigürasyon Seçenekleri 🛠️
 
@@ -52,6 +67,12 @@ Kullandığınız teknolojik şeyleri temiz ve özelleştirilebilir ikonlarla te
 | `i`       | İkon adlarının virgülle ayrılmış listesi  | Evet    | /         |
 | `perline` | Satır başına ikon sayısı                  | Hayır   | 15        |
 | `radius`  | İkonların kenar yarıçapı (25 ve 85 arası) | Hayır   | 40        |
+
+### Karanlık ve Aydınlık Mod 🌗
+
+`Skills Icons` artık otomatik tema algılamayı destekliyor — ikonlar, parametre veya manuel kurulum olmadan sisteminizin karanlık 🌙 veya aydınlık ☀️ moduna sorunsuzca uyum sağlar.
+
+Bu davranış, kullanıcının mevcut tema tercihini algılayan ve SVG renklerini buna göre ayarlayan `CSS` yerleşik medya sorgusu `prefers-color-scheme` sayesinde çalışır.
 
 ### Kullanılabilir İkonlar 🎨
 
@@ -74,10 +95,13 @@ Herkesin katkısını memnuniyetle karşılıyoruz! Yardımcı olmak isterseniz,
 git clone https://github.com/syvixor/skills-icons.git
 
 # Bağımlılıkları kurun
-pnpm install # veya npm install
+yarn install
 
 # Geliştirme sunucusunu başlatın
-pnpm dev # veya npm run dev
+yarn dev
+
+# Testleri çalıştırın
+yarn test
 ```
 
 Başlamak için daha fazla talimat için [CONTRIBUTING.md](../../.github/CONTRIBUTING.md) dosyasındaki yönergelere bakın.
@@ -134,10 +158,6 @@ Bu projeyi faydalı bulursanız şunları göz önünde bulundurun:
 ### Katkıda Bulunanlara Teşekkürler 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Altyapı Bilgisi 🛟
-
-Bu proje [Vercel](https://vercel.com) üzerinde dağıtılıp barındırılmaktadır.
 
 ### Lisans 📝
 

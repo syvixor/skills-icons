@@ -1,11 +1,25 @@
-## Skills Icons ✨
+<p align="center">
+  <img src="https://builder.syvixor.com/apple-touch-icon.png" width="90" height="90" alt="Skills Icons" />
+</p>
+<h1 align="center">Skills Icons</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/npm/v/%40syvixor%2Fskills-icons?style=flat-square&label=VERSION&color=%2334A2EB" alt="NPM Version" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons" target="_blank">
+    <img src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&label=STARS&color=%23EBAE34" alt="Github Stars" />
+  </a>
+  <a href="https://github.com/syvixor/skills-icons/issues" target="_blank">
+    <img src="https://img.shields.io/github/issues/syvixor/skills-icons?style=flat-square&label=ISSUES&color=%23F25633" alt="Github Stars" />
+  </a>
+</p>
 
+<p align="center">
 Präsentieren Sie Ihren Tech-Stack mit anpassbaren Icons, liste einfach die Technologien, die Sie verwenden wollen getrennt durch Kommas.
+</p>
 
-### Beispiel 💡
-
-![Banner Dark](../../.github/example-dark.png#gh-dark-mode-only)
-![Banner Light](../../.github/example-light.png#gh-light-mode-only)
+> [!IMPORTANT]
+> Wir würden uns sehr freuen, wenn Sie unserem Repository einen Stern geben würden! Dies hilft uns, mehr Sichtbarkeit zu erlangen und das Projekt zu unterstützen.
 
 ### Verfügbare Sprachen 🌐
 
@@ -31,19 +45,20 @@ Präsentieren Sie Ihren Tech-Stack mit anpassbaren Icons, liste einfach die Tech
 - 🇮🇩 [Bahasa Indonesia (Indonesian)](../id/README.md)
 - 🇳🇱 [Nederlands (Dutch)](../nl/README.md)
 
-> [!IMPORTANT]
-> Wir würden uns sehr freuen, wenn Sie unserem Repository einen Stern geben würden! Dies hilft uns, mehr Sichtbarkeit zu erlangen und das Projekt zu unterstützen.
-
 #### Main-URLs 🔗
 
 - https://skills.syvixor.com
 - https://skills-icons.vercel.app
 
+##### Beispiel ❔
+
 ```markdown
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 ```
 
-[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,vue,nuxt,mongodb,prisma)](https://github.com/syvixor/skills-icons)
+##### Vorschau 🌄
+
+[![Skills](https://skills.syvixor.com/api/icons?i=ts,node,expressjs,react,tailwindcss,postgresql,prisma,zustand)](https://github.com/syvixor/skills-icons)
 
 ### Konfigurationsoptionen 🛠️
 
@@ -52,6 +67,12 @@ Präsentieren Sie Ihren Tech-Stack mit anpassbaren Icons, liste einfach die Tech
 | `i`       | Komma-getrennte Liste von Icon-Namen              | Ja           | /        |
 | `perline` | Anzahl der Icons pro Zeile                        | Nein         | 15       |
 | `radius`  | Eckenradius der Icons (Wert zwischen 25 und 85)   | Nein         | 40       |
+
+### Dunkel- & Hellmodus 🌗
+
+`Skills Icons` unterstützt jetzt die automatische Erkennung des Themes — Icons passen sich nahtlos an den dunklen 🌙 oder hellen ☀️ Modus deines Systems an, ohne Parameter oder manuelle Einrichtung.
+
+Dieses Verhalten wird durch die `CSS`-Media-Query `prefers-color-scheme` ermöglicht, die die aktuelle Theme-Präferenz des Benutzers erkennt und die SVG-Farben entsprechend anpasst.
 
 ### Verfügbare Icons 🎨
 
@@ -74,10 +95,13 @@ Wir begrüßen Unterstützung von allen! Falls Sie bei der Weiterentwicklung hel
 git clone https://github.com/syvixor/skills-icons.git
 
 # Abhängigkeiten installieren
-pnpm install # oder npm install
+yarn install
 
 # Entwicklungsserver starten
-pnpm dev # oder npm run dev
+yarn dev
+
+# Tests ausführen
+yarn test
 ```
 
 Für weitere Anweisungen um zu starten, lesen Sie bitte die Richtlinien in der [CONTRIBUTING.md](./CONTRIBUTING.md).
@@ -129,10 +153,6 @@ Falls Sie dieses Projekt hilfreich finden, würden wir uns sehr freuen, wenn Sie
 ### Dank an alle Mitwirkenden 🙏
 
 [![Contributors](https://contrib.rocks/image?repo=syvixor/skills-icons)](https://github.com/syvixor/skills-icons/graphs/contributors)
-
-### Powered By 🛟
-
-Dieses Projekt wird bereitgestellt und gehostet mit [Vercel](https://vercel.com)
 
 ### Lizenz 📝
 
